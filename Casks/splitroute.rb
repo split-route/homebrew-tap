@@ -1,7 +1,7 @@
 # Written by the splitroute release workflow (scripts/update-cask.sh).
 cask "splitroute" do
-  version "0.12.0"
-  sha256 "2fae552947a38bef584833f6f557253efb02c975680d36a881877b50d9a43d9e"
+  version "0.13.0"
+  sha256 "82f438351908d7f0643b6a5fd677d74dd91e2dff3a70a2a57eb5587802a5d6ae"
 
   url "https://github.com/split-route/macos/releases/download/v#{version}/Splitroute_#{version}_macos.dmg"
   name "splitroute"
